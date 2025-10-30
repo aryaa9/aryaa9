@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left"> I'm a 3rd year Computer Science Student at Wilfrid Laurier University.</p>
+<p align="left"> I'm a 4th year Computer Science Student at Wilfrid Laurier University.</p>
 
 ###
 
